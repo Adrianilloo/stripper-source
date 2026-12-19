@@ -11,12 +11,12 @@ jobs:
       matrix:
         os:
           - ubuntu-22.04
-          - windows-2022
+          - windows-latest
 
         include:
           - os: ubuntu-22.04
             os_short: linux
-          - os: windows-2022
+          - os: windows-latest
             os_short: windows
 
     steps:
